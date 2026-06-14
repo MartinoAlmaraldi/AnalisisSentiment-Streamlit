@@ -1,0 +1,40 @@
+{
+  "best_model": "SVM (LinearSVC)",
+  "label_map": {
+    "0": "negatif",
+    "1": "netral",
+    "2": "positif"
+  },
+  "accuracy": 71.92,
+  "f1_weighted": 0.7061,
+  "dataset_size": 1011,
+  "train_size": 808,
+  "test_size": 203,
+  "class_distribution": {
+    "negatif": 609,
+    "positif": 268,
+    "netral": 134
+  },
+  "all_models": [
+    {
+      "Model": "SVM (LinearSVC)",
+      "Accuracy": 71.92,
+      "F1-Weighted": 0.7061
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 69.46,
+      "F1-Weighted": 0.6521
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 67.49,
+      "F1-Weighted": 0.6429
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 67.0,
+      "F1-Weighted": 0.6445
+    }
+  ]
+}
