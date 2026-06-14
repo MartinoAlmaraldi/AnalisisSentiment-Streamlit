@@ -31,17 +31,21 @@ def load_lexicon():
     df_pos = pd.read_csv(
         asset_path("positive.tsv"),
         sep="\t",
-        header=None,
-        names=["word", "weight"],
+        dtype={"word": str},
     )
     df_neg = pd.read_csv(
         asset_path("negative.tsv"),
         sep="\t",
-        header=None,
-        names=["word", "weight"],
+        dtype={"word": str},
     )
-    pos_dict = dict(zip(df_pos['word'], df_pos['weight']))
-    neg_dict = dict(zip(df_neg['word'], df_neg['weight']))
+
+    df_pos["weight"] = pd.to_numeric(df_pos["weight"], errors="coerce")
+    df_neg["weight"] = pd.to_numeric(df_neg["weight"], errors="coerce")
+    df_pos = df_pos.dropna(subset=["word", "weight"])
+    df_neg = df_neg.dropna(subset=["word", "weight"])
+
+    pos_dict = dict(zip(df_pos["word"], df_pos["weight"]))
+    neg_dict = dict(zip(df_neg["word"], df_neg["weight"]))
     return pos_dict, neg_dict
 
 @st.cache_data
