@@ -114,7 +114,7 @@ with st.sidebar:
     st.markdown("**Tentang Aplikasi**")
     st.markdown("""
     Aplikasi ini menganalisis sentimen tweet 
-    berbahasa Indonesia menggunaka Lexicon InSet untuk auto-labeling dan Machine Learning untuk klasifikasi
+    berbahasa Indonesia menggunakan Lexicon InSet untuk auto-labeling dan Machine Learning untuk klasifikasi
     """)
 
 # ─── HALAMAN 1: PREDIKSI ───────────────────────────────────
@@ -236,7 +236,7 @@ elif halaman == "Informasi Dataset & Model":
     **Aturan pelabelan:**
     - Skor positif > negatif → **Positif**
     - Skor negatif > positif → **Negatif**  
-    - Skor seimbang / tidak ada kata ditemukan → **Netral** ✅
+    - Skor seimbang / tidak ada kata ditemukan → **Netral** 
     """)
     
     st.markdown("---")
